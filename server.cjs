@@ -243,10 +243,10 @@ var staticCourses = [
     description: "Developed by the world-class UCL Knowledge Lab, ScratchMaths links computer programming with Key Stage 2 mathematical content. Under YVIA peer mentors, students dive deep into the Scratch programming block syntax to explore geometry, symmetries, variables, and coordinate grids, shifting from passive screen users to creative mathematically minded programmers.",
     descriptionZh: "Developed by the world-class UCL Knowledge Lab, ScratchMaths links computer programming with Key Stage 2 mathematical content. Under YVIA peer mentors, students dive deep into the Scratch programming block syntax to explore geometry, symmetries, variables, and coordinate grids, shifting from passive screen users to creative mathematically minded programmers.",
     images: [
-      "/src/assets/images/scratch_maths_learning_1780441786319.png",
-      "/src/assets/images/scratch_maths_art_1780441801018.png",
-      "/src/assets/images/scratch_maths_peer_1780441816378.png",
-      "/src/assets/images/scratch_maths_interface_1780441832376.png"
+      "/assets/scratch_maths_learning_1780441786319.png",
+      "/assets/scratch_maths_art_1780441801018.png",
+      "/assets/scratch_maths_peer_1780441816378.png",
+      "/assets/scratch_maths_interface_1780441832376.png"
     ],
     approved: true
   },
@@ -266,10 +266,10 @@ var staticCourses = [
     description: "Our Drone program bridges the gap between software programming and physical mechanics. Moving beyond standard screen play, students assemble educational quadcopters, learn physical laws of lift, yaw, pitch, and roll, and write precise autonomous path scripts using Block-based languages and Python to navigate obstacle courses.",
     descriptionZh: "Our Drone program bridges the gap between software programming and physical mechanics. Moving beyond standard screen play, students assemble educational quadcopters, learn physical laws of lift, yaw, pitch, and roll, and write precise autonomous path scripts using Block-based languages and Python to navigate obstacle courses.",
     images: [
-      "/src/assets/images/drone_assembly_1780442981249.png",
-      "/src/assets/images/drone_coding_pure_1780443362735.png",
-      "/src/assets/images/drone_flight_1780443008643.png",
-      "/src/assets/images/drone_physics_1780443022348.png"
+      "/assets/drone_assembly_1780442981249.png",
+      "/assets/drone_coding_pure_1780443362735.png",
+      "/assets/drone_flight_1780443008643.png",
+      "/assets/drone_physics_1780443022348.png"
     ],
     approved: true
   },
@@ -289,10 +289,10 @@ var staticCourses = [
     description: "MIR combines high-precision modular joints, complex gears, and interactive sensors with block programming. Students design, build, and program physical robot prototypes (e.g. intelligent sorters, line-trackers) to explore the basics of engineering design, tactile learning, and system logic.",
     descriptionZh: "MIR combines high-precision modular joints, complex gears, and interactive sensors with block programming. Students design, build, and program physical robot prototypes (e.g. intelligent sorters, line-trackers) to explore the basics of engineering design, tactile learning, and system logic.",
     images: [
-      "/src/assets/images/zmrobo_assembly_1780443384038.png",
-      "/src/assets/images/zmrobo_sensor_1780443400305.png",
-      "/src/assets/images/zmrobo_programming_1780443416555.png",
-      "/src/assets/images/zmrobo_mechanics_1780443454422.png"
+      "/assets/zmrobo_assembly_1780443384038.png",
+      "/assets/zmrobo_sensor_1780443400305.png",
+      "/assets/zmrobo_programming_1780443416555.png",
+      "/assets/zmrobo_mechanics_1780443454422.png"
     ],
     approved: true
   },
@@ -312,10 +312,10 @@ var staticCourses = [
     description: "Featuring Maths professional visual-dynamic software suites, this course transforms static formulas and plane geometries into touchable, draggable interactive elements. Students develop intense geometric intuition and easily grasp algebraic equations by watching variables morph in real-time.",
     descriptionZh: "Featuring Maths professional visual-dynamic software suites, this course transforms static formulas and plane geometries into touchable, draggable interactive elements. Students develop intense geometric intuition and easily grasp algebraic equations by watching variables morph in real-time.",
     images: [
-      "/src/assets/images/hawgent_dynamic_geometry_1780443868827.png",
-      "/src/assets/images/hawgent_trigonometry_1780443884256.png",
-      "/src/assets/images/hawgent_algebra_blocks_1780443899111.png",
-      "/src/assets/images/hawgent_3d_projection_1780443911575.png"
+      "/assets/hawgent_dynamic_geometry_1780443868827.png",
+      "/assets/hawgent_trigonometry_1780443884256.png",
+      "/assets/hawgent_algebra_blocks_1780443899111.png",
+      "/assets/hawgent_3d_projection_1780443911575.png"
     ],
     approved: true
   },
@@ -335,10 +335,10 @@ var staticCourses = [
     description: "Specifically tailored for secondary levels, this course focuses on peer-led mathematical inquiry. Rather than rote homework drills, YVIA peer leaders guide students through mathematical beauties: visual proofs without words, real-world data analysis, introductory cryptography, and logical challenge design.",
     descriptionZh: "Specifically tailored for secondary levels, this course focuses on peer-led mathematical inquiry. Rather than rote homework drills, YVIA peer leaders guide students through mathematical beauties: visual proofs without words, real-world data analysis, introductory cryptography, and logical challenge design.",
     images: [
-      "/src/assets/images/secmaths_chalkboard_1780444627246.png",
-      "/src/assets/images/secmaths_precision_1780444643265.png",
-      "/src/assets/images/secmaths_academic_1780444658617.png",
-      "/src/assets/images/secmaths_homework_1780444674614.png"
+      "/assets/secmaths_chalkboard_1780444627246.png",
+      "/assets/secmaths_precision_1780444643265.png",
+      "/assets/secmaths_academic_1780444658617.png",
+      "/assets/secmaths_homework_1780444674614.png"
     ],
     approved: true
   },
@@ -358,10 +358,10 @@ var staticCourses = [
     description: 'Empower kids to master AI as creative owners rather than mere consumers. Combining "peer group collaboration" with "real-world playability," this workshop guides students to integrate AI tools with physical media (tabletop board games, plant tokens, smart artifacts) to redesign interactive loops in their immediate surroundings.',
     descriptionZh: 'Empower kids to master AI as creative owners rather than mere consumers. Combining "peer group collaboration" with "real-world playability," this workshop guides students to integrate AI tools with physical media (tabletop board games, plant tokens, smart artifacts) to redesign interactive loops in their immediate surroundings.',
     images: [
-      "/src/assets/images/aico_collaboration_1780446541477.png",
-      "/src/assets/images/aico_prompt_design_1780445344415.png",
-      "/src/assets/images/aico_storyboard_1780445362724.png",
-      "/src/assets/images/aico_play_physical_1780446864951.png"
+      "/assets/aico_collaboration_1780446541477.png",
+      "/assets/aico_prompt_design_1780445344415.png",
+      "/assets/aico_storyboard_1780445362724.png",
+      "/assets/aico_play_physical_1780446864951.png"
     ],
     approved: true
   }
@@ -378,10 +378,10 @@ var staticEvents = [
     descriptionZh: "We will guide all participants to use AI tools to transform daily life into fun, interactive experiences. Through teamwork, we nurture children's innovative thinking and AI application skills while enhancing interaction among participants and exploring the endless possibilities of AI and playability together. Based on Citizens of Play references.",
     targetAudience: "Youth & Family Teams (7-16 years with parents)",
     images: [
-      "/src/assets/images/aico_collaboration_1780446541477.png",
-      "/src/assets/images/aico_prompt_design_1780445344415.png",
-      "/src/assets/images/aico_storyboard_1780445362724.png",
-      "/src/assets/images/aico_play_physical_1780446864951.png"
+      "/assets/aico_collaboration_1780446541477.png",
+      "/assets/aico_prompt_design_1780445344415.png",
+      "/assets/aico_storyboard_1780445362724.png",
+      "/assets/aico_play_physical_1780446864951.png"
     ],
     approved: true,
     creatorId: null,
@@ -399,10 +399,10 @@ var staticEvents = [
     descriptionZh: "Dive directly into the ScratchMaths curriculum with hands-on, interactive computer challenges. Guided by YVIA youth peer leaders, children will learn how geometric angles trace beautiful spiral art and code their very first mathematically verified coordinate-chasing arcade game.",
     targetAudience: "Suggested Ages 8-12 (No laptop required, YVIA provided)",
     images: [
-      "/src/assets/images/scratch_maths_learning_1780441786319.png",
-      "/src/assets/images/scratch_maths_peer_1780441816378.png",
-      "/src/assets/images/scratch_maths_art_1780441801018.png",
-      "/src/assets/images/scratch_maths_interface_1780441832376.png"
+      "/assets/scratch_maths_learning_1780441786319.png",
+      "/assets/scratch_maths_peer_1780441816378.png",
+      "/assets/scratch_maths_art_1780441801018.png",
+      "/assets/scratch_maths_interface_1780441832376.png"
     ],
     approved: true,
     creatorId: null,
@@ -810,7 +810,7 @@ async function startServer() {
         });
       }
       const id = "evt-" + Date.now();
-      const imgsJson = JSON.stringify(images && images.length > 0 ? images : ["/src/assets/images/aico_collaboration_1780446541477.png"]);
+      const imgsJson = JSON.stringify(images && images.length > 0 ? images : ["/assets/aico_collaboration_1780446541477.png"]);
       await db.run(
         `INSERT INTO events (id, title, titleZh, status, location, date, description, descriptionZh, targetAudience, images, approved, notes, creatorId, creatorEmail, submissionStatus)
          VALUES (?, ?, ?, 'upcoming', ?, ?, ?, ?, ?, ?, 0, '', ?, ?, 'pending')`,
